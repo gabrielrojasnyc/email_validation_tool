@@ -1,0 +1,11 @@
+original_email,status,issues_found,recommended_action,suggested_correction,deliverable_status,technical_details
+john.smith@contoso.com,VALID,None,Email appears valid,,unknown,
+jane.doe@abc.com,NEEDS ATTENTION,Using personal email instead of company domain (contoso.com),Review and correct email address,,unknown,
+bob@gmai.com,NEEDS ATTENTION,Possible domain typo - did you mean gmail.com?; Using personal email instead of company domain (contoso.com),Update to: bob@gmail.com,bob@gmail.com,unknown,
+test@acme.ai,NEEDS ATTENTION,Suspicious/fake email pattern detected,Replace with employee's actual email address,,unknown,
+null,NEEDS ATTENTION,Missing email address - placeholder value found; Cannot parse email,Review and correct email address,,undeliverable,
+fake123@contoso.com,NEEDS ATTENTION,Suspicious/fake email pattern detected,Replace with employee's actual email address,,unknown,
+eve@yahooo.com,NEEDS ATTENTION,Possible domain typo - did you mean yahoo.com?; Using personal email instead of company domain (contoso.com),Update to: eve@yahoo.com,eve@yahoo.com,unknown,
+frank.lee@hotmai.com,NEEDS ATTENTION,Possible domain typo - did you mean hotmail.com?; Using personal email instead of company domain (contoso.com),Update to: frank.lee@hotmail.com,frank.lee@hotmail.com,unknown,
+grace..taylor@abc.com,NEEDS ATTENTION,Contains consecutive dots,Remove extra dots from email address,,unknown,
+sample@example.com,NEEDS ATTENTION,Suspicious/fake email pattern detected,Replace with employee's actual email address,,unknown,

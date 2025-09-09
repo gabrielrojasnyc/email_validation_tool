@@ -1,0 +1,11 @@
+employee_id,name,email
+001,John Smith,john.smith@contoso.com
+002,Jane Doe,jane.doe@abc.com
+003,Bob Wilson,bob@gmai.com
+004,Alice Brown,test@acme.ai
+005,Charlie Davis,null
+006,Diana Miller,fake123@contoso.com
+007,Eve Garcia,eve@yahooo.com
+008,Frank Lee,frank.lee@hotmai.com
+009,Grace Taylor,grace..taylor@abc.com
+010,Henry Johnson,sample@example.com
